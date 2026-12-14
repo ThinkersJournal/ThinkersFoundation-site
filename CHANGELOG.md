@@ -3,6 +3,15 @@
 Versions follow the portfolio rule: every pushed change bumps the version; pre-1.0 the second number is the
 breaking-change number.
 
+## 0.1.38 - 2026-12-14
+
+Dependencies, CI pins and docs; not breaking. Number provisional until pm-assist confirms at the gate.
+
+- npm: astro 7.5.1, @astrojs/sitemap 3.7.8, @fontsource-variable/fraunces and inter 5.3.2, @astrojs/check 0.9.12, @playwright/test 1.66.0, @axe-core/playwright 4.14.1, plus transitive updates. typescript stays 6.0.3 (`astro check` refuses 7).
+- CI: actions/setup-node v7.2.0; advisory CodeRipper `portfolio` job pinned to `0f858a83` (installs coderipper 0.48.27).
+- Removed an internal review record that does not belong in this repo.
+- `ROADMAP.md`: header and rows 2, 3 and 15 re-read 2026-12-14.
+
 ## 0.1.37 - 2026-11-26
 
 SPDX-License-Identifier header (`MIT OR Apache-2.0`) added to the 14 tracked .ts/.mjs sources; ROADMAP row 15. No behaviour change; not breaking. Allocated by pm-assist.
@@ -67,13 +76,13 @@ Docs only; number provisional until the PM confirms at the gate.
 
 CI only; number provisional until the PM confirms at the gate.
 
-- `ci-pr.yml`: advisory CodeRipper `portfolio` job repinned from ee9c3950 (0.9.24) to 83585ae (coderipper main after #174, installs 0.10.0), which adds SEC-009 and patent-sweep-record. `docs/PATENT-SWEEP.md` already names line 0.1, has the ideas/queries/hits headings and no `unread` row, so the new rule is read against a record that satisfies it.
+- `ci-pr.yml`: advisory CodeRipper `portfolio` job repinned from ee9c3950 (0.9.24) to 83585ae (coderipper main after #174, installs 0.10.0).
 
 ## 0.1.26 - 2026-10-25
 
 Docs only; number provisional until the PM confirms at the gate.
 
-- `docs/PATENT-SWEEP.md`: retroactive patent sweep (PM board 286). Three candidate ideas; four hits, claims read, all clear.
+- An internal review record was added (since removed from this repo).
 
 ## 0.1.25 - 2026-10-25
 
