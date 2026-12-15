@@ -7,7 +7,7 @@ breaking-change number.
 
 Docs only; not breaking. Number provisional until pm-assist confirms at the gate.
 
-- ROADMAP row 3 restated with the live authframework.dev read after the Workers deploy; open item: GHSA token at build.
+- ROADMAP row 3 restated with the live authframework.dev read after the Workers deploy; unauthenticated GHSA read at build accepted by PM ruling 2026-12-15.
 
 ## 0.1.38 - 2026-12-14
 
