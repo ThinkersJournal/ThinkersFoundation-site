@@ -3,6 +3,12 @@
 Versions follow the portfolio rule: every pushed change bumps the version; pre-1.0 the second number is the
 breaking-change number.
 
+## 0.1.39 - 2026-12-15
+
+Docs only; not breaking. Number provisional until pm-assist confirms at the gate.
+
+- ROADMAP row 3 restated with the live authframework.dev read after the Workers deploy; open item: GHSA token at build.
+
 ## 0.1.38 - 2026-12-14
 
 Dependencies, CI pins and docs; not breaking. Number provisional until pm-assist confirms at the gate.
