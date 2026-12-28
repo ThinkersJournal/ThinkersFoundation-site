@@ -3,6 +3,13 @@
 Versions follow the portfolio rule: every pushed change bumps the version; pre-1.0 the second number is the
 breaking-change number.
 
+## 0.1.40 - 2026-12-28
+
+Dependencies; not breaking. Number provisional until pm-assist confirms at the gate.
+
+- Clears the Dependabot `domutils` and `css-what` alerts with an `overrides` entry for `svgo` (`css-select` 7.0.0, `css-what` ^8.1.0); `npm audit` reports 0 vulnerabilities. `svgo` 4.1.0 (latest) still asks for the old ranges; drop the override once a release does not.
+- astro ^7.5.3, @playwright/test ^1.66.1, both fontsource variable fonts ^6.0.1, lockfile refreshed. `engines.node` is now >=22.23.4, which astro 7.5 requires.
+
 ## 0.1.39 - 2026-12-15
 
 Docs only; not breaking. Number provisional until pm-assist confirms at the gate.
